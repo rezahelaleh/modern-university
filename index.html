@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <header class="site-header glass-panel">
+    <a href="#hero" class="brand magnetic">Modern University</a>
+    <nav aria-label="Primary navigation">
+      <a href="#programs">Programs</a>
+      <a href="#campus">Campus</a>
+      <a href="#research">Research</a>
+      <a href="#admissions">Admissions</a>
+    </nav>
+    <a class="button magnetic" href="#contact">Apply now</a>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section-padding">
+      <div class="hero-copy reveal-up">
+        <p class="eyebrow">Future-ready learning ecosystem</p>
+        <h1>Design your next chapter at a university built for modern minds.</h1>
+        <p class="lede">Explore interdisciplinary programs, studio-style learning, research labs, and a campus experience shaped around curiosity, community, and momentum.</p>
+        <div class="hero-actions">
+          <a class="button dark magnetic" href="#programs">Explore programs</a>
+          <a class="button ghost magnetic" href="#campus">Tour campus</a>
+        </div>
+      </div>
+      <div class="hero-visual image-reveal parallax" data-speed="0.16">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80" alt="Students walking across a bright university campus" />
+        <div class="stat-card glass-panel">
+          <strong>94%</strong>
+          <span>graduates employed or in advanced study</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="University highlights">
+      <div class="marquee-track">
+        <span>Innovation Labs</span><span>Global Faculty</span><span>Creative Campus</span><span>Career Pathways</span><span>Research Studios</span>
+        <span>Innovation Labs</span><span>Global Faculty</span><span>Creative Campus</span><span>Career Pathways</span><span>Research Studios</span>
+      </div>
+    </section>
+
+    <section id="programs" class="section-padding programs">
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Academic programs</p>
+        <h2>Choose a path that moves with the world.</h2>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card glass-panel reveal-up"><span>01</span><h3>Design & Media</h3><p>Build portfolios through immersive studios, critiques, and brand collaborations.</p></article>
+        <article class="bento-card glass-panel reveal-up"><span>02</span><h3>Engineering</h3><p>Prototype intelligent systems with mentors across robotics, climate, and computation.</p></article>
+        <article class="bento-card glass-panel reveal-up featured"><span>03</span><h3>Business Futures</h3><p>Launch ideas with venture labs, analytics tracks, and real-world consulting sprints.</p></article>
+        <article class="bento-card glass-panel reveal-up"><span>04</span><h3>Health Sciences</h3><p>Learn in simulation suites and community clinics designed for human-centered care.</p></article>
+      </div>
+    </section>
+
+    <section id="campus" class="section-padding campus">
+      <div class="section-heading reveal-up">
+        <p class="eyebrow">Campus life</p>
+        <h2>A bright, connected campus made for collaboration.</h2>
+      </div>
+      <div class="horizontal-gallery">
+        <figure class="gallery-card image-reveal"><img src="https://images.unsplash.com/photo-1492538368677-f6e0afe31dcc?auto=format&fit=crop&w=900&q=80" alt="University library atrium" /><figcaption>Open learning commons</figcaption></figure>
+        <figure class="gallery-card image-reveal"><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80" alt="Graduates celebrating together" /><figcaption>Supportive student network</figcaption></figure>
+        <figure class="gallery-card image-reveal"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80" alt="Students collaborating at a table" /><figcaption>Project-based studios</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="research" class="section-padding split-section">
+      <div class="image-reveal parallax" data-speed="-0.12"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=80" alt="Research lab equipment" /></div>
+      <div class="glass-panel content-card reveal-up">
+        <p class="eyebrow">Research impact</p>
+        <h2>Labs that turn questions into breakthroughs.</h2>
+        <p>Students join faculty-led research in climate resilience, ethical AI, health equity, and creative technology from their first year.</p>
+        <a class="button magnetic" href="#contact">Meet our labs</a>
+      </div>
+    </section>
+
+    <section id="admissions" class="section-padding admissions glass-panel reveal-up">
+      <p class="eyebrow">Admissions</p>
+      <h2>Applications are reviewed holistically, with space for your story.</h2>
+      <div class="steps">
+        <div><strong>01</strong><span>Share your interests</span></div>
+        <div><strong>02</strong><span>Submit transcripts</span></div>
+        <div><strong>03</strong><span>Interview with faculty</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer section-padding">
+    <div><p class="eyebrow">Start here</p><h2>Modern University</h2></div>
+    <a class="button dark magnetic" href="mailto:admissions@example.edu">admissions@example.edu</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
